@@ -142,13 +142,13 @@ After installation, OpenClaw will have the following capabilities:
 
 **Chat Interface Example:**
 
-![OpenClaw Chat Interface](docs/images/chat-interface.png)
+![OpenClaw Chat Interface](./docs/images/chat-interface.png)
 
-![OpenClaw Chat Interface](docs/images/chat-interface2.png)
+![OpenClaw Chat Interface](./docs/images/chat-interface2.png)
 
 **Project Generation Example:**
 
-![Project Generation Result](docs/images/project-generated.png)
+![Project Generation Result](./docs/images/project-generated.png)
 
 ### View Generated Files
 
@@ -164,11 +164,11 @@ After installation, OpenClaw will have the following capabilities:
 
 **File Explorer Interface:**
 
-![File Explorer](docs/images/file-explorer.png)
+![File Explorer](./docs/images/file-explorer.png)
 
 **Code Viewer Interface:**
 
-![Code Viewer](docs/images/code-viewer.png)
+![Code Viewer](./docs/images/code-viewer.png)
 
 ## 🏗️ Project Structure
 

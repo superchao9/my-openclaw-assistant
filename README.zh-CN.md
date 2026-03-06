@@ -142,13 +142,13 @@ cp -r skills/fullstack-project-creator ~/.openclaw/workspace/skills/
 
 **对话界面示例：**
 
-![OpenClaw 对话界面](docs/images/chat-interface.png)
+![OpenClaw 对话界面](./docs/images/chat-interface.png)
 
-![OpenClaw 对话界面](docs/images/chat-interface2.png)
+![OpenClaw 对话界面](./docs/images/chat-interface2.png)
 
 **项目生成示例：**
 
-![项目生成结果](docs/images/project-generated.png)
+![项目生成结果](./docs/images/project-generated.png)
 
 ### 查看生成的文件
 
@@ -164,11 +164,11 @@ cp -r skills/fullstack-project-creator ~/.openclaw/workspace/skills/
 
 **文件预览界面：**
 
-![文件预览](docs/images/file-explorer.png)
+![文件预览](./docs/images/file-explorer.png)
 
 **代码查看界面：**
 
-![代码查看](docs/images/code-viewer.png)
+![代码查看](./docs/images/code-viewer.png)
 
 ## 🏗️ 项目结构
 
