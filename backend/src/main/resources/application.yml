@@ -1,0 +1,28 @@
+server:
+  port: 38081
+spring:
+  application:
+    name: my-openclaw-assistant
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/fjc_generator?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+openclaw:
+  gateway:
+    url: http://localhost:18789
+    token: fec0278b404b833a4370b2edad26419dce92d604629c0e4c
